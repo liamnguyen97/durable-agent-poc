@@ -1,0 +1,14 @@
+[project]
+name = "durable-workflow-chatbot-poc"
+version = "0.1.0"
+description = "FastAPI SSE backend for the durable workflow chatbot POC"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "openai-agents>=0.17.7",
+  "python-dotenv>=1.2.2",
+  "uvicorn[standard]>=0.30.0",
+]
+
+[tool.uv]
+package = false
